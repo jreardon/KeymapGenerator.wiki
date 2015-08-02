@@ -1,17 +1,17 @@
 Upon launching the application, the user is greeted with the following screen:
-![](http://imgur.com/GbXVg3V)
+![](http://imgur.com/GbXVg3V.png)
 
 To import a Keymap file, select File > Import and select the desired keymap file from the Planck directory inside the TMK project.
-![](http://imgur.com/Ch5lQiu)
+![](http://imgur.com/Ch5lQiu.png)
 
 The user will then see an import success/failure message.
-![](http://imgur.com/ltv7N9B)
+![](http://imgur.com/ltv7N9B.png)
 
 To edit a layer, the use must select the desired layer through the Select Layer menu. Once a layer is selected, a grid of "Keys" will be populated with their function displayed.
-![](http://imgur.com/N593bHv)
+![](http://imgur.com/N593bHv.png)
 
 Keys may be edited by clicking on them and using the Keymap section to the right of the screen.
-![](http://imgur.com/vcgWTcj)
+![](http://imgur.com/vcgWTcj.png)
 
 ### Keymap Type
 Each key can be of three different types: Keypress, Momentary Layer, and Set Layer. A Momentary Layer key will temporarily change the layer to the selected Reference Layer. An example of this are the Raise and Lower buttons. A Set Layer will permanently change the current layer. An example of this is the ability to switch from Qwerty to Colemak in the Planck's default layout. Everything else is considered a Keypress.
